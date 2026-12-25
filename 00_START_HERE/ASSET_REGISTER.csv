@@ -1,0 +1,44 @@
+relative_path,width_px,height_px,color_mode,notes
+04_SHARED_ASSETS/Clara_Alden_Sprite_Asset_Sheet.png,1536,1024,RGBA,Alpha channel present; verify alpha visually
+04_SHARED_ASSETS/Generic_Rigging_Sprite_Sheet.png,1536,1024,RGBA,Alpha channel present; verify alpha visually
+04_SHARED_ASSETS/Schoolgirl_Animation_Pose_Lineup.png,1536,1024,RGBA,Alpha channel present; verify alpha visually
+99_ORIGINAL_FILES/Original/clara.png,1536,1024,RGB,RGB checkerboard may be baked-in; inspect before cutout
+99_ORIGINAL_FILES/Original/clara_hair.png,1536,1024,RGBA,Alpha channel present; verify alpha visually
+99_ORIGINAL_FILES/Original/Clara_Anime_Character_Expression_Sheet.png,1536,1024,RGB,RGB checkerboard may be baked-in; inspect before cutout
+99_ORIGINAL_FILES/Original/Alden_Anime_Character_Sprite_Sheet.png,1536,1024,RGB,RGB checkerboard may be baked-in; inspect before cutout
+99_ORIGINAL_FILES/Original/clara_blink.png,2172,724,RGB,RGB checkerboard may be baked-in; inspect before cutout
+99_ORIGINAL_FILES/Original/Alden_Character_Animation_Sheet.png,1536,1024,RGBA,Alpha channel present; verify alpha visually
+99_ORIGINAL_FILES/Original/Clara_Anime_Character_Reference_Sheet.png,1536,1024,RGB,RGB checkerboard may be baked-in; inspect before cutout
+99_ORIGINAL_FILES/Original/clara_motion.png,1536,1024,RGB,RGB checkerboard may be baked-in; inspect before cutout
+99_ORIGINAL_FILES/HD/clara_hair_HD_upscaled.png,4096,2731,RGBA,Alpha channel present; verify alpha visually
+99_ORIGINAL_FILES/HD/Clara_and_Alden_Sprite_Asset_Sheet-3.png,1536,1024,RGBA,Alpha channel present; verify alpha visually
+99_ORIGINAL_FILES/HD/clara_blink_HD_upscaled.png,4096,1365,RGB,RGB checkerboard may be baked-in; inspect before cutout
+99_ORIGINAL_FILES/HD/alden_character_animation_sheet_HD_upscaled.png,4096,2731,RGBA,Alpha channel present; verify alpha visually
+99_ORIGINAL_FILES/HD/clara_HD_upscaled.png,4096,2731,RGB,RGB checkerboard may be baked-in; inspect before cutout
+99_ORIGINAL_FILES/HD/Anime_Schoolgirl_Animation_Pose_Lineup-1.png,1536,1024,RGBA,Alpha channel present; verify alpha visually
+99_ORIGINAL_FILES/HD/clara_anime_character_reference_sheet_HD_upscaled.png,4096,2731,RGB,RGB checkerboard may be baked-in; inspect before cutout
+99_ORIGINAL_FILES/HD/Anime_Character_Rigging_Sprite_Sheet-4.png,1536,1024,RGBA,Alpha channel present; verify alpha visually
+99_ORIGINAL_FILES/HD/clara_motion_HD_upscaled.png,4096,2731,RGB,RGB checkerboard may be baked-in; inspect before cutout
+99_ORIGINAL_FILES/HD/alden_anime_character_sprite_sheet_HD_upscaled.png,4096,2731,RGB,RGB checkerboard may be baked-in; inspect before cutout
+99_ORIGINAL_FILES/HD/clara_anime_character_expression_sheet_HD_upscaled.png,4096,2731,RGB,RGB checkerboard may be baked-in; inspect before cutout
+01_CHARACTER_BIBLE/Clara/Clara_Character_Reference_ORIGINAL.png,1536,1024,RGB,RGB checkerboard may be baked-in; inspect before cutout
+01_CHARACTER_BIBLE/Alden/Alden_Character_Reference_ORIGINAL.png,1536,1024,RGB,RGB checkerboard may be baked-in; inspect before cutout
+02_CLARA/Hair/Clara_Hair_Reference_HD.png,4096,2731,RGBA,Alpha channel present; verify alpha visually
+02_CLARA/Hair/Clara_Hair_Reference.png,1536,1024,RGBA,Alpha channel present; verify alpha visually
+02_CLARA/Motion/Clara_Motion_Poses_HD.png,4096,2731,RGB,RGB checkerboard may be baked-in; inspect before cutout
+02_CLARA/Motion/Clara_Motion_Poses.png,1536,1024,RGB,RGB checkerboard may be baked-in; inspect before cutout
+02_CLARA/Eyes/Clara_Blink_Eyes_Open.png,724,724,RGB,RGB checkerboard may be baked-in; inspect before cutout
+02_CLARA/Eyes/Clara_Blink_Eyes_Half_Closed.png,724,724,RGB,RGB checkerboard may be baked-in; inspect before cutout
+02_CLARA/Eyes/Clara_Blink_Sequence_HD.png,4096,1365,RGB,RGB checkerboard may be baked-in; inspect before cutout
+02_CLARA/Eyes/Clara_Blink_Eyes_Closed.png,724,724,RGB,RGB checkerboard may be baked-in; inspect before cutout
+02_CLARA/Eyes/Clara_Blink_Sequence_Full.png,2172,724,RGB,RGB checkerboard may be baked-in; inspect before cutout
+02_CLARA/Expressions/Clara_Expression_Sheet.png,1536,1024,RGB,RGB checkerboard may be baked-in; inspect before cutout
+02_CLARA/Expressions/Clara_Expression_Sheet_HD.png,4096,2731,RGB,RGB checkerboard may be baked-in; inspect before cutout
+02_CLARA/Reference/Clara_Composite_Reference.png,1536,1024,RGB,RGB checkerboard may be baked-in; inspect before cutout
+02_CLARA/Reference/Clara_Reference_Sheet_HD.png,4096,2731,RGB,RGB checkerboard may be baked-in; inspect before cutout
+02_CLARA/Reference/Clara_HD_Composite.png,4096,2731,RGB,RGB checkerboard may be baked-in; inspect before cutout
+02_CLARA/Reference/Clara_Reference_Sheet.png,1536,1024,RGB,RGB checkerboard may be baked-in; inspect before cutout
+03_ALDEN/Expressions_and_Motion/Alden_Motion_Poses_HD.png,4096,2731,RGBA,Alpha channel present; verify alpha visually
+03_ALDEN/Expressions_and_Motion/Alden_Animation_Sheet.png,1536,1024,RGBA,Alpha channel present; verify alpha visually
+03_ALDEN/Reference/Alden_Sprite_Reference.png,1536,1024,RGB,RGB checkerboard may be baked-in; inspect before cutout
+03_ALDEN/Reference/Alden_Reference_Sheet_HD.png,4096,2731,RGB,RGB checkerboard may be baked-in; inspect before cutout
